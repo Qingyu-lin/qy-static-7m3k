@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "scope": "drama",
+  "version": "202612300643",
+  "generatedAt": 1798613038699,
+  "model": "BAAI/bge-small-zh-v1.5",
+  "hasSwing": false,
+  "encrypted": true,
+  "graphPath": "recommend/drama-graph.dat",
+  "itemCount": 1970,
+  "edgeCount": 39400,
+  "packetBytes": 226038,
+  "gzipBytes": 226018,
+  "plainSha256": "cc1263e7f18106b023da49736e8f11d1ce92197c0535ad39e1e4be7070222589"
+}
