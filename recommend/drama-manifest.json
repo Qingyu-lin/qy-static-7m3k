@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "drama",
-  "version": "202701010018",
-  "generatedAt": 1798762712724,
+  "version": "202701020038",
+  "generatedAt": 1798850317920,
   "model": "BAAI/bge-small-zh-v1.5",
   "hasSwing": false,
   "encrypted": true,
   "graphPath": "recommend/drama-graph.dat",
-  "itemCount": 1987,
-  "edgeCount": 39740,
-  "packetBytes": 227110,
-  "gzipBytes": 227090,
-  "plainSha256": "c9bd7afc24886d5743f9dcd3342903cdc5caa0a14aad5ec1d2f07fc4f6ca4371"
+  "itemCount": 1925,
+  "edgeCount": 38500,
+  "packetBytes": 220238,
+  "gzipBytes": 220218,
+  "plainSha256": "229acd659d1646afc96c73bfafc1ca1141ec8ff71a71fc41d04f0597596aa0f9"
 }
