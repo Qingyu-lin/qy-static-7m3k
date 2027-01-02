@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "202701010008",
-  "generatedAt": 1798762139069,
+  "version": "202701020031",
+  "generatedAt": 1798849914606,
   "model": "BAAI/bge-small-zh-v1.5",
   "hasSwing": false,
   "encrypted": true,
   "graphPath": "recommend/graph.dat",
   "itemCount": 5500,
   "edgeCount": 110000,
-  "packetBytes": 879869,
-  "gzipBytes": 879849,
-  "plainSha256": "39442d2472a143cf3eed00d3b9dc0a577aa15d61f8c28e5912444b16e8361a86"
+  "packetBytes": 880816,
+  "gzipBytes": 880796,
+  "plainSha256": "1c699a3e360f86f6ea8b5932a3a99a76b91eeb28e307917c10c0dab7b8227eb7"
 }
